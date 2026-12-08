@@ -8,4 +8,4 @@ Contest (ABU Robocon) is an Asian-Oceanian college robot competition. In the com
 [`Robocon 2023 Certificate`](https://drive.google.com/file/d/1AZVT5h_39917kZ-jQ-4AHFau4hDDgrHa/view?usp=sharing)
 
 ### Previous Year Competition
-* **[Robocon 2022](https://github.com)** — Legacy codebase and related files from the 2022 competition.
+* **[Robocon 2022](https://github.com/jayvala5555/Project-2022.git)** — Legacy codebase and related files from the 2022 competition.
